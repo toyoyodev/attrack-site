@@ -45,15 +45,20 @@
   <!-- ===== 日本語 ===== -->
   <div class="card" id="ja">
     <h1>プライバシーポリシー（AtTrack）</h1>
-    <p class="updated">最終更新日: 2026年6月30日</p>
+    <p class="updated">最終更新日: 2026年8月7日</p>
     <p>本プライバシーポリシーは、ToyoKou（以下「開発者」）が提供する iOS アプリ「AtTrack」（以下「本アプリ」）における、利用者の情報の取り扱いについて定めるものです。</p>
 
     <h2>1. 本アプリの位置づけ</h2>
     <p>本アプリは、競技プログラミングサイト「AtCoder」の利用者が自身の活動を記録・可視化するための<strong>非公式の第三者ツール</strong>です。AtCoder 株式会社が提供・運営・承認するものではありません。</p>
 
     <h2>2. 収集する情報</h2>
-    <p>本アプリは、利用者の氏名・メールアドレス・位置情報・連絡先などの<strong>個人情報を一切収集しません</strong>。また、利用者を追跡（トラッキング）するための識別子も使用しません。</p>
-    <p>利用者が入力する AtCoder のユーザー名（ハンドルネーム）および各種設定（通知設定、フレンドとして登録したユーザー名など）は、<strong>お使いの端末内にのみ保存</strong>され、開発者や第三者のサーバーに送信・保存されることはありません。</p>
+    <p>本アプリは、利用者の氏名・メールアドレス・位置情報・連絡先などの個人情報を収集しません。また、利用者を追跡（トラッキング）するための識別子も使用しません。</p>
+    <p>利用者が入力する AtCoder のユーザー名（ハンドルネーム）および各種設定（通知設定、フレンドとして登録したユーザー名など）は、原則として<strong>お使いの端末内にのみ保存</strong>されます。</p>
+    <p>例外として、<strong>「レーティング更新通知」を有効にした場合に限り</strong>、通知を配信するために次の情報を開発者が管理するサーバーに登録します（詳細は「4. 通知」参照）。</p>
+    <ul>
+      <li>AtCoder のユーザー名（AtCoder 上で公開されている情報です）</li>
+      <li>プッシュ通知の宛先を示すデバイストークン（Apple が発行する通知配信用の識別子）</li>
+    </ul>
 
     <h2>3. 外部サービスからのデータ取得</h2>
     <p>本アプリは、利用者が入力したユーザー名に対応する公開データ（問題、提出、レーティング、コンテスト情報など）を表示するため、以下の外部サービスへ通信します。</p>
@@ -64,7 +69,10 @@
     <p>これらの通信で送信されるのは、表示に必要な公開ユーザー名等のみです。これらは AtCoder 上で公開されている情報であり、本アプリが追加で個人情報を送信することはありません。各外部サービスにおける情報の取り扱いは、それぞれの提供者のポリシーに従います。</p>
 
     <h2>4. 通知</h2>
-    <p>本アプリのコンテスト通知は、端末内で生成される<strong>ローカル通知</strong>です。通知の生成・配信のために外部サーバーへ情報を送信することはありません。</p>
+    <p>本アプリの通知には2種類あります。</p>
+    <p><strong>コンテスト開始前通知</strong>は、端末内で生成されるローカル通知です。生成・配信のために外部サーバーへ情報を送信することはありません。</p>
+    <p><strong>レーティング更新通知</strong>（設定で有効にした場合のみ）は、コンテスト後のレーティング変動をお知らせするプッシュ通知です。この機能のため、前記「2. 収集する情報」のユーザー名とデバイストークンを、開発者が管理するサーバー（Cloudflare, Inc. のクラウド基盤上で稼働）に登録します。サーバーはこれらを<strong>通知の配信のみ</strong>に使用し、他目的での利用・第三者への提供・広告や解析への利用は行いません。通知は Apple のプッシュ通知サービス（APNs）を通じて配信されます。</p>
+    <p>この登録情報は、<strong>設定で通知を無効にすると削除</strong>されます。アプリを削除した場合も、無効になったトークンは自動的にサーバーから削除されます。</p>
 
     <h2>5. アプリ内課金</h2>
     <p>本アプリには、開発を応援するための任意の「チップ（投げ銭）」機能があります。決済は Apple の App Store（StoreKit）を通じて処理され、クレジットカード番号などの決済情報を開発者が受け取ることはありません。チップの有無によって機能が変わることはありません。</p>
@@ -73,10 +81,10 @@
     <p>本アプリは、アクセス解析ツール、広告、トラッキング目的の第三者 SDK を<strong>一切使用していません</strong>。</p>
 
     <h2>7. 子どものプライバシー</h2>
-    <p>本アプリは個人情報を収集しないため、年齢を問わず安心してご利用いただけます。</p>
+    <p>本アプリが扱う情報は、AtCoder 上で公開されているユーザー名と通知配信用のトークンのみであり、氏名・連絡先などの個人情報は収集しません。年齢を問わず安心してご利用いただけます。</p>
 
     <h2>8. データの保存と削除</h2>
-    <p>端末内に保存された設定・ユーザー名は、本アプリを削除することですべて消去されます。</p>
+    <p>端末内に保存された設定・ユーザー名は、本アプリを削除することですべて消去されます。サーバーに登録された通知用の情報（ユーザー名・デバイストークン）は、レーティング更新通知を無効にした時点で削除されます。</p>
 
     <h2>9. 本ポリシーの変更</h2>
     <p>本ポリシーは、必要に応じて改定することがあります。重要な変更がある場合は、本ページにて告知します。</p>
@@ -91,15 +99,20 @@
   <!-- ===== English ===== -->
   <div class="card" id="en" hidden>
     <h1>Privacy Policy (AtTrack)</h1>
-    <p class="updated">Last updated: June 30, 2026</p>
+    <p class="updated">Last updated: August 7, 2026</p>
     <p>This Privacy Policy explains how ToyoKou ("the Developer") handles your information in the iOS app "AtTrack" ("the App").</p>
 
     <h2>1. About the App</h2>
     <p>The App is an <strong>unofficial, third-party tool</strong> that lets users of the competitive programming site "AtCoder" record and visualize their own activity. It is not provided, operated, or endorsed by AtCoder Inc.</p>
 
     <h2>2. Information We Collect</h2>
-    <p>The App <strong>does not collect any personal information</strong> such as your name, email address, location, or contacts. It does not use any identifiers for tracking purposes.</p>
-    <p>The AtCoder username (handle) you enter, along with your settings (notification preferences, the usernames you add as friends, etc.), is <strong>stored only on your device</strong>. It is never transmitted to or stored on the Developer's servers or any third party.</p>
+    <p>The App does not collect personal information such as your name, email address, location, or contacts. It does not use any identifiers for tracking purposes.</p>
+    <p>The AtCoder username (handle) you enter, along with your settings (notification preferences, the usernames you add as friends, etc.), is in principle <strong>stored only on your device</strong>.</p>
+    <p>As the sole exception, <strong>only if you enable "Rating update notifications"</strong>, the following information is registered on a server operated by the Developer in order to deliver those notifications (see "4. Notifications" for details):</p>
+    <ul>
+      <li>Your AtCoder username (information that is already public on AtCoder)</li>
+      <li>A device token — an identifier issued by Apple that designates where push notifications are delivered</li>
+    </ul>
 
     <h2>3. Data Retrieved from External Services</h2>
     <p>To display public data (problems, submissions, ratings, contest information, etc.) for the username you enter, the App communicates with the following external services:</p>
@@ -110,7 +123,10 @@
     <p>These requests transmit only the public username and similar data needed for display, all of which are already public on AtCoder. The App does not send any additional personal information. Information handling by these external services is governed by their respective policies.</p>
 
     <h2>4. Notifications</h2>
-    <p>Contest notifications are <strong>local notifications</strong> generated on your device. No information is sent to any external server to create or deliver them.</p>
+    <p>The App provides two kinds of notifications.</p>
+    <p><strong>Pre-contest reminders</strong> are local notifications generated on your device. No information is sent to any external server to create or deliver them.</p>
+    <p><strong>Rating update notifications</strong> (only if you enable them in Settings) are push notifications that inform you of rating changes after contests. To provide this feature, the username and device token described in Section 2 are registered on a server operated by the Developer (running on cloud infrastructure provided by Cloudflare, Inc.). The server uses them <strong>solely to deliver these notifications</strong> — never for any other purpose, never shared with third parties, and never used for advertising or analytics. Notifications are delivered through the Apple Push Notification service (APNs).</p>
+    <p>This registration is <strong>deleted when you turn the notifications off</strong> in Settings. If you delete the App, the invalidated token is also removed from the server automatically.</p>
 
     <h2>5. In-App Purchases</h2>
     <p>The App offers an optional "tip" to support development. Payments are processed through Apple's App Store (StoreKit); the Developer never receives your payment details such as credit card numbers. Features are identical whether or not you tip.</p>
@@ -119,10 +135,10 @@
     <p>The App uses <strong>no</strong> analytics tools, advertising, or third-party SDKs for tracking.</p>
 
     <h2>7. Children's Privacy</h2>
-    <p>Because the App collects no personal information, it can be used safely by users of any age.</p>
+    <p>The only information the App handles is your publicly visible AtCoder username and a notification delivery token; it collects no personal information such as names or contact details. It can be used safely by users of any age.</p>
 
     <h2>8. Data Retention and Deletion</h2>
-    <p>All settings and the username stored on your device are removed when you delete the App.</p>
+    <p>All settings and the username stored on your device are removed when you delete the App. The notification registration on the server (username and device token) is deleted as soon as you disable rating update notifications.</p>
 
     <h2>9. Changes to This Policy</h2>
     <p>We may update this Policy as needed. Significant changes will be announced on this page.</p>
